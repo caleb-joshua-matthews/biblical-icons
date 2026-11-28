@@ -1,4 +1,4 @@
-const CACHE_NAME = 'biblical-icons-v6';
+const CACHE_NAME = 'biblical-icons-v7';
 const ASSETS = [
   './',
   './index.html',
